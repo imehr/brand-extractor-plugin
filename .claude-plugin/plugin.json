@@ -1,0 +1,23 @@
+{
+  "name": "brand-extractor",
+  "version": "1.0.0",
+  "description": "Extract, validate, and document complete design systems and brand identities from any URL. Uses a generator-critic validation loop with 5 quality gates to produce production-ready design tokens, component replications, and brand voice analysis.",
+  "author": {
+    "name": "Mehran Mozaffari",
+    "email": "mehran.mozaffari@gmail.com"
+  },
+  "homepage": "https://github.com/imehr/brand-extractor-plugin",
+  "repository": "https://github.com/imehr/brand-extractor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "brand-extraction",
+    "design-tokens",
+    "dtcg",
+    "visual-validation",
+    "brand-voice",
+    "css-extraction",
+    "playwright",
+    "component-replication"
+  ]
+}
